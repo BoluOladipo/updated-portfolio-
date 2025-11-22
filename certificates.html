@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates - Oladipo Boluwaduro</title>
+<style>
+  body {
+    background-color: #000;
+    color: #32CD32;
+    font-family: monospace;
+    margin: 0;
+    padding: 2rem;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #7FFF00;
+    margin-bottom: 2rem;
+  }
+  .back{
+    color: #7FFF00;
+  }
+
+  .certificates-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .certificate-card {
+    background-color: #111;
+    border: 2px solid #32CD32;
+    border-radius: 15px;
+    width: 280px;
+    overflow: hidden;
+    box-shadow: 0 0 5px #32CD32;
+    transition: all 0.4s ease;
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  .certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #32CD32, 0 0 25px #7FFF00;
+  }
+
+  .certificate-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  .certificate-info {
+    padding: 1rem;
+  }
+
+  .certificate-info h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: #7FFF00;
+  }
+
+  .certificate-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #ADFF2F;
+  }
+
+  /* Resume Button */
+  .resume-btn {
+    display: block;
+    width: max-content;
+    margin: 3rem auto 0 auto;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-family: monospace;
+    color: #7FFF00;
+    border: 2px solid #7FFF00;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px #7FFF00;
+  }
+
+  .resume-btn:hover {
+    background-color: #32CD32;
+    color: #000;
+    box-shadow: 0 0 15px #32CD32, 0 0 25px #7FFF00;
+    transform: translateY(-2px);
+  }
+
+  @media(max-width:768px){
+    .certificate-card { width: 90%; }
+  }
+  .back-btn {
+  color: #32CD32;       /* Change text color */
+  font-size: 1.5rem;    /* Change size */
+  font-weight: bold;     /* Optional: make it bold */
+  text-decoration: none; /* Remove underline if it’s a link */
+  transition: color 0.3s;
+}
+
+.back-btn:hover {
+  color: #7FFF00;       /* Color on hover */
+  cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+<a href="index.html" class="back-btn">&lt; Back</a>
+
+<h1>Certificates</h1>
+
+<div class="certificates-container">
+  <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/udemy bootstrap.jpg" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>Full Stack Course CSS, Bootstrap ,JavaScript, PHP Certificate</h3>
+      <p>Issued: April 2025</p>
+    </div>
+  </div>
+
+    <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/intro to python.png" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>Introduction to Python Certificate</h3>
+      <p>Issued: Sep 2024</p>
+    </div>
+  </div>
+    <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/python internediate.png" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>Python Intermediate Certificate</h3>
+      <p>Issued: Sep 2024</p>
+    </div>
+  </div>
+    <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/python dev.png" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>Python Developer Certificate</h3>
+      <p>Issued: Sep 2024</p>
+    </div>
+  </div>
+    <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/intro to C.png" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>Introduction to C Certificate</h3>
+      <p>Issued: Jan 2024</p>
+    </div>
+  </div>
+    <!-- Example Certificate 1 -->
+  <div class="certificate-card">
+    <img src="images/C intermediate.png" alt="React Developer Certificate">
+    <div class="certificate-info">
+      <h3>C Intermediate Certificate</h3>
+      <p>Issued: Jan 2024</p>
+    </div>
+  </div>
+  <!-- Example Certificate 2 -->
+  <div class="certificate-card">
+    <img src="images/Udemyy ui adobe.jpg" alt="Next.js Professional Certificate">
+    <div class="certificate-info">
+      <h3>UI UX Design with Adobe XD - Master UX/UI Design: Craft Engaging Experiences with Adobe XD Certificate</h3>
+      <p>Issued: April 2025</p>
+    </div>
+  </div>
+
+  <!-- Add all your other certificates here -->
+</div>
+
+
+
+<script>
+  // Fade-in scroll animation
+  const cards = document.querySelectorAll('.certificate-card');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.2 });
+
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
